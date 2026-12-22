@@ -1,11 +1,11 @@
 # Build-a-Flashcard-Quiz-App
 
-I built this study app for freeCodeCamp’s Flashcard Quiz lab using HTML, CSS, and TypeScript. It lets you create your own flashcards and review them in your browser.
+I built this study app for freeCodeCamp’s Flashcard Quiz lab. It starts with three web development flashcards and lets you add your own questions and answers.
 
-[Try the live app](https://fmasodi.github.io/Build-a-Flashcard-Quiz-App/)
+**[Try the live app](https://fmasodi.github.io/Build-a-Flashcard-Quiz-App/)**
 
 ## Source code
 
-- [HTML layout](index.html)
+- [Published app](index.html)
 - [CSS styles](styles.css)
-- [TypeScript logic](index.ts)
+- [TypeScript source](index.ts)
