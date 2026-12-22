@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcard Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Flashcard Quiz</h1>
+
+    <div class="layout">
+      <section class="deck" aria-label="Flashcard deck">
+        <button id="flashcard" type="button" aria-pressed="false">
+          <span id="card-side">Question</span>
+          <span id="card-text"></span>
+          <span id="card-hint">Click to reveal the answer</span>
+        </button>
+
+        <div class="controls">
+          <button id="prev-btn" type="button">Previous</button>
+          <button id="next-btn" type="button">Next</button>
+          <span id="card-count" role="status"></span>
+          <button id="delete-btn" type="button">Delete</button>
+        </div>
+      </section>
+
+      <form id="entry-form">
+        <h2>Add a card</h2>
+
+        <label for="front-text">Question</label>
+        <textarea id="front-text" rows="3" aria-describedby="form-error"></textarea>
+
+        <label for="back-text">Answer</label>
+        <textarea id="back-text" rows="3" aria-describedby="form-error"></textarea>
+
+        <p id="form-error" role="alert"></p>
+        <button type="submit">Add card</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="index.ts"></script>
+</body>
+</html>
